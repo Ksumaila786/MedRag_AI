@@ -1,0 +1,56 @@
+# Environments and API keys
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env.local
+
+# Virtual environments
+venv/
+backend/venv/
+env/
+ENV/
+.venv/
+
+# Python cache & bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+backend/__pycache__/
+backend/app/__pycache__/
+backend/app/*/__pycache__/
+
+# Vector database storage & temp uploads
+chroma_db/
+backend/chroma_db/
+temp_*
+
+# Node & Next.js build
+node_modules/
+frontend/node_modules/
+.next/
+frontend/.next/
+out/
+build/
+dist/
+
+# Evaluation outputs & models
+final_rag_evaluation_metrics.csv
+*.pth
+*.bin
+
+# IDE & Editor files
+.vscode/
+backend/.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
