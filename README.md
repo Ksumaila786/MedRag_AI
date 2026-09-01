@@ -13,11 +13,16 @@
 
 > **A production-ready Clinical Retrieval-Augmented Generation (RAG) platform that ingests multi-page medical PDFs and scanned image laboratory reports, performs dense + sparse hybrid retrieval, integrates live medical web search via Tavily, and synthesizes context-grounded diagnostic insights with confidence scoring.**
 
+<p align="center">
+  <img src="assets/medrag_ui_preview.png" alt="MedRAG Clinical Intelligence Dashboard" width="100%" />
+</p>
+
 ---
 
 ## 📑 Table of Contents
 
 - [🌟 System Highlights](#-system-highlights)
+- [🖥️ Clinical Dashboard UI](#️-clinical-dashboard-ui)
 - [🏛️ System Architecture](#️-system-architecture)
 - [🔄 Detailed Clinical Workflows](#-detailed-clinical-workflows)
   - [1. Document Ingestion & Multi-Engine OCR Pipeline](#1-document-ingestion--multi-engine-ocr-pipeline)
@@ -47,6 +52,16 @@
 | **🌐 Agentic Tavily Web Search** | Automatically triggers clinical web searches on authoritative medical databases when local context is insufficient. |
 | **📊 Confidence Scoring** | Evaluates response grounding and returns discrete diagnostic confidence ratings (`High`, `Medium`, `Low`). |
 | **💻 Modern Responsive UI** | Clean, dark-mode clinical dashboard built with Next.js, TailwindCSS, Lucide icons, and real-time ingestion status indicators. |
+
+---
+
+## 🖥️ Clinical Dashboard UI
+
+The platform provides a modern, dark-mode clinical workspace optimized for healthcare professionals and researchers:
+
+- **📂 Document Upload Panel**: Fast drag-and-drop ingestion with instant file-type detection (PDF, PNG, JPG, JPEG) and extraction status badges.
+- **⚡ Active Session Diagnostics**: Real-time vector store statistics displaying indexed chunk counts and active document names.
+- **💬 Clinical Intelligence Chat**: Interactive diagnostic assistant with pre-configured clinical queries, contextual follow-ups, and categorized confidence scores.
 
 ---
 
